@@ -7,7 +7,8 @@ values.push(300);
 values.push({ id: 12, name: "VS Code" });
 values.push("work");
 
-// values.pop()
+console.log(values);
 
-console.log(values[1]);
+// 
+values.pop()
 console.log(values);
