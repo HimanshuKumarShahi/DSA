@@ -9,7 +9,6 @@ values.push("work");
 
 console.log(values);
 
-// 
 values.pop()
 // values[6]='Book'
 console.log(values);
