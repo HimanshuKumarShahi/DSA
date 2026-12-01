@@ -11,4 +11,12 @@ console.log(values);
 
 // 
 values.pop()
+// values[6]='Book'
 console.log(values);
+
+let arr = new Array(2);
+arr[0]=55;
+arr[1]=15;
+arr[2]=99;
+arr[3]=1;
+console.log(arr);
