@@ -25,7 +25,7 @@ let num_Array = new Array(5);
 let sum = 0;
 for (let i = 0; i <= num_Array.length - 1; i++) {
   num_Array[i] = Number(prompt("Enter a Value:"));
-  sum+=num_Array[i]
+  sum += num_Array[i];
 }
 // num_Array[1] = Number(prompt("Enter a Number:"));
 // num_Array[2] = Number(prompt("Enter a Number:"));
