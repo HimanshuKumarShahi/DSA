@@ -21,10 +21,15 @@ arr[2] = 99;
 arr[3] = 1;
 console.log(arr);
 
-let num_Array = new Array(5)
-num_Array[0] = Number(prompt("Enter a Number:"));
-num_Array[1] = Number(prompt("Enter a Number:"));
-num_Array[2] = Number(prompt("Enter a Number:"));
-num_Array[3] = Number(prompt("Enter a Number:"));
-num_Array[4] = Number(prompt("Enter a Number:"));
+let num_Array = new Array(5);
+let sum = 0;
+for (let i = 0; i <= num_Array.length - 1; i++) {
+  num_Array[i] = Number(prompt("Enter a Value:"));
+  sum+=num_Array[i]
+}
+// num_Array[1] = Number(prompt("Enter a Number:"));
+// num_Array[2] = Number(prompt("Enter a Number:"));
+// num_Array[3] = Number(prompt("Enter a Number:"));
+// num_Array[4] = Number(prompt("Enter a Number:"));
 console.log(num_Array);
+console.log(sum);
