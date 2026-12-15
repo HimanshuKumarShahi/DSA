@@ -7,7 +7,7 @@ for (let i = 2; i <= arr.length - 1; i++) {
   if (arr[i] > max) {
     min = max;
     max = arr[i];
-  } else {
+  } else if(arr[i]>min && max !== arr[i]){
     min = arr[i];
   }
 }
